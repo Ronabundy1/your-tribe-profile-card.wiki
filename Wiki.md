@@ -21,13 +21,12 @@ Dit visitekaartje is gebouwd met behulp van de volgende technologieën:
 
 - HTML
 - CSS
-- JavaScript
+- VSA
 
 ## Installatie
 
 Je kunt dit visitekaartje lokaal op je computer installeren door de volgende stappen te volgen:
 
-1. Clone deze repository naar je lokale machine met behulp van Git:
 
-   ```bash
-   git clone https://github.com/jouw-gebruikersnaam/visitekaartje.git
+
+  
