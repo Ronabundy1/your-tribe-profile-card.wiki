@@ -1,6 +1,6 @@
 # Mijn Visitekaartje
 
-Dit is de GitHub-repository voor mijn persoonlijke visitekaartje. Hier kun je de broncode van mijn visitekaartje vinden en instructies voor het gebruik ervan.
+
 
 ## Inhoud
 
