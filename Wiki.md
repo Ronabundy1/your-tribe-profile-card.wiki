@@ -43,5 +43,25 @@ Deze structuur bevat een header met mijn visitekaartjetitel en een profielgedeel
 
 <img width="450" alt="Schermafbeelding 2023-09-21 200612 VK" src="https://github.com/Ronabundy1/your-tribe-profile-card/assets/118179932/aa6d4109-4d6c-4415-accc-044103865d1f">
 
+### CSS-styling
+
+ Selectoren: Ik gebruik CSS-selectoren zoals body, .profile, .blauw-kader, .link, etc., om specifieke HTML-elementen te selecteren voor stijltoewijzing.
+
+Eigenschappen: Ik stel eigenschappen in zoals background-color, font-family, color, border, margin, padding, enz., om de visuele kenmerken van geselecteerde elementen te bepalen.
+
+Achtergrond en Kleur: Ik pas background-color toe voor achtergrondkleur en color voor tekstkleur. Ook gebruik ik linear-gradient voor kleurverlopen.
+
+Layout en Afmetingen: Ik beheer de lay-out en afmetingen van elementen met eigenschappen zoals margin, padding, max-width, min-width, flex, en box-sizing.
+
+Overgangen en Animaties: Overgangen worden gedefinieerd met transition, waardoor ik animaties kan activeren, zoals kleurwijzigingen en schaduwvervaging bij hover. Keyframe-animaties worden ook gebruikt via @keyframes.
+
+Pseudo-klassen en -elementen: Ik maak gebruik van pseudo-klassen zoals :hover om stijlen te activeren bij interactie en pseudo-elementen zoals ::before om extra inhoud aan elementen toe te voegen.
+
+Schaduwen: Om diepte toe te voegen, gebruik ik box-shadow om schaduweffecten rond elementen te creëren.
+
+Flexbox Layout: Met display: flex beheer ik de lay-out van elementen binnen de .profile-sectie, waardoor flexibele positionering mogelijk is.
+
+Deze CSS-elementen en -regels helpen bij het vormgeven en stylen van mijn webpagina, waardoor deze er aantrekkelijk en interactief uitziet. Door ze aan te passen, kan ik de gewenste visuele effecten voor mijn website bereiken.
+
 
 
