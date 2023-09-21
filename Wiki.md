@@ -39,22 +39,9 @@ Na het schetsen heb ik een gedetailleerde breakdownschetsen gemaakt om mijn ontw
 
 ### HTML Structuur
 
-Ik begon met het opzetten van de HTML-structuur voor mijn visitekaartje, inclusief secties voor persoonlijke informatie en contactgegevens:
+Deze structuur bevat een header met mijn visitekaartjetitel en een profielgedeelte dat ik heb onderverdeeld in twee kolommen (links en rechts). In de linker kolom heb ik blauwe kaders geplaatst met mijn persoonlijke gegevens en hobby's, terwijl de rechter kolom mijn profielfoto en een korte biografie bevat. Ik heb het geheel opgemaakt met CSS-stijlen voor een aantrekkelijke weergave.
 
-```html
-<!-- HTML-structuur voor persoonlijke informatie -->
-<section id="personal-info">
-  <h1>Mijn Naam</h1>
-  <p>Professionele titel</p>
-</section>
+<img width="450" alt="Schermafbeelding 2023-09-21 200612 VK" src="https://github.com/Ronabundy1/your-tribe-profile-card/assets/118179932/aa6d4109-4d6c-4415-accc-044103865d1f">
 
-<!-- HTML-structuur voor contactgegevens -->
-<section id="contact-info">
-  <ul>
-    <li>Email: jouw@email.com</li>
-    <li>LinkedIn: [Jouw LinkedIn-profiel](https://www.linkedin.com/in/jouwprofiel/)</li>
-  </ul>
-</section>
 
-![IMG_1404 breakdown](https://github.com/Ronabundy1/your-tribe-profile-card/assets/118179932/b320ba6e-be9b-4195-91ab-951638a76e05)
 
